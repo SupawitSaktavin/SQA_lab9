@@ -16,7 +16,17 @@ class FavoriteMovieMockitoTest {
 	@Test
 	void testUsingMockito() {
 		MovieService movieservice = mock(MovieService.class);
-		List<String> movielist = Arrays.asList("Top Gun: Maverick action", "John Wick action", "Mission: Impossible action");
+		List<String> movielist = Arrays.asList(	"The Notebook [datenight]",
+												"The Nun [horror]",
+												"50 First Dates [datenight]",
+												"Top Gun: Maverick [action]", 
+												"John Wick [action]", 
+												"Annabelle [horror]",
+												"Mission: Impossible [action]",
+												"A Walk to Remember [datenight]", 
+												"The Conjuring [horror]",
+												"The Lucky One [datenight]"
+											   );
 		
 		when(movieservice.getMovieCatalogue("supawit", "action")).thenReturn(movielist);
 		
